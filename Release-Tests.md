@@ -1,5 +1,9 @@
 ### This is a list of recommended tests to be run on Debreate before creating a stable release:
 
+[Tests](https://github.com/AntumDeluge/debreate/blob/0.7/docs/tests.txt)
+
+<script src="https://github.com/AntumDeluge/debreate/blob/0.7/docs/tests.txt"></script>
+
 - First run dialog
   - Appears if '~/.config/debreate/config' file not found
   - Appears if '~/.config/debreate/config' corrupted
